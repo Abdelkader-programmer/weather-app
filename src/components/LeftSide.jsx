@@ -34,10 +34,6 @@ export default function LeftSide(){
     const [description , setDescription] = useState(null);
 
     useEffect(()=>{
-        i18n.changeLanguage('en');
-    }, [])
-
-    useEffect(()=>{
         // Make a request for a user with a given ID
         axios.get('https://api.openweathermap.org/data/2.5/weather?lat=30.033333&lon=31.233334&appid=a6fa5f04dc6e5db3976f6e1c1b4618ab',
             {
@@ -78,7 +74,7 @@ export default function LeftSide(){
             <section className='w-full'>
                 <div className='w-full flex justify-center gap-10 items-center mt-3 onPhone'>
                     <Typography variant="h4" gutterBottom className='text-white'>
-                        {t('Egypt')}
+                        {t('egypt')}
                     </Typography>
                     <Typography variant="h6" gutterBottom className='text-white'>
                         {DateAndTime.day} -- {DateAndTime.time}
@@ -103,13 +99,13 @@ export default function LeftSide(){
                         </div>
                         <div className='flex justify-between mt-5'>
                             <Typography variant="h6" gutterBottom className='text-white'>
-                                {t('Max')} : {maxTemp}
+                                {t('max')} : {maxTemp}
                             </Typography>
                             <Typography variant="h6" gutterBottom className='text-white'>
                                 |
                             </Typography>
                             <Typography variant="h6" gutterBottom className='text-white'>
-                                {t('Min')} : {minTemp}
+                                {t('min')} : {minTemp}
                             </Typography>
                         </div>
                     </div>

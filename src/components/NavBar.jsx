@@ -23,8 +23,14 @@ export default function NavBar(){
                             onChange={(event) =>{
                                 const lang = event.target.value;
                                 setLanguage(lang);
-                                if(lang === 'English') i18n.changeLanguage('en');
-                                if(lang === 'عربي') i18n.changeLanguage('ar');
+                                if(lang === 'English') {
+                                    i18n.changeLanguage('en');
+                                    localStorage.setItem('language', 'en');
+                                }
+                                if(lang === 'عربي') {
+                                    i18n.changeLanguage('ar');
+                                    localStorage.setItem('language', 'ar');
+                                }
                             }}
                             className='p-2 font border-2 border-black rounded-sm font-bold outline-none textPhone'>
                                 <option value="" className='textPhone'>Language</option>
